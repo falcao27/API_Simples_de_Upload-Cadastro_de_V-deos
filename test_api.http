@@ -1,0 +1,50 @@
+### Criar vídeo 1
+POST http://127.0.0.1:8000/videos
+Content-Type: application/json
+
+{
+    "titulo": "BOLSONARO MÚSICA (PLAYLIST P/ CARRETA) ",
+    "descricao": "PLAYLIST ATUALIZADA PARA 2026) ",
+    "link": "https://www.youtube.com/watch?v=A-FfV1ek-B4&list=PLZolQtAnD84HNgcCdzYBp8qwJ2r9Ezwsu"
+}
+
+### Criar vídeo 2
+POST http://127.0.0.1:8000/videos
+Content-Type: application/json
+
+
+{
+    "titulo": "Dire Straits - Sultans Of Swing (Alchemy Live)",
+    "descricao": "Dire Straits – Live 1978-1992' is out now (UK/ROW). Out January 19th, 2024.",
+    "link": "https://www.youtube.com/watch?v=8Pa9x9fZBtY&list=RD8Pa9x9fZBtY&start_radio=1"
+}
+
+### Criar vídeo 3
+POST http://127.0.0.1:8000/videos
+Content-Type: application/json
+
+{
+    "titulo": "Os vingadores",
+    "descricao": "Os Vingadores ficam divididos tanto sobre como abordar Loki quanto à revelação de que a S.H.I.E.L.D. planeja aproveitar o Tesseract para desenvolver armas poderosas como um impedimento contra extraterrestres hostis.",
+    "link": "https://www.youtube.com/watch?v=dy9Z6zoQanw"
+}
+
+### Listar todos os vídeos
+GET http://127.0.0.1:8000/videos
+
+### Buscar vídeo por ID
+GET http://127.0.0.1:8000/videos/1
+
+### Atualizar vídeo
+PUT http://127.0.0.1:8000/videos/1
+Content-Type: application/json
+
+{
+    "titulo": "BOLSONARO MÚSICA (PLAYLIST P/ CARRETA) ",
+    "titulo": "PLAYLIST ATUALIZADA PARA 2026) ",
+    "descricao": "",
+    "link": "https://www.youtube.com/watch?v=A-FfV1ek-B4&list=PLZolQtAnD84HNgcCdzYBp8qwJ2r9Ezwsu"
+}
+
+### Excluir vídeo por Id
+DELETE http://127.0.0.1:8000/videos/2
